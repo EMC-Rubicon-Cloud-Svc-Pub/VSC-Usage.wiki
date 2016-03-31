@@ -153,7 +153,7 @@ OBJECT USER OPERATIONS
 ----------------------
 
 There are many ways to interact with the object storage via the S3 API. Please see
-* [The main page under "Object Storage Usage"][Home]
+* [[The main page under "Object Storage Usage"|Home]]
 
 
 RESELLER API

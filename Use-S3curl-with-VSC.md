@@ -18,16 +18,7 @@ chmod u+rx s3curl.pl
 
 **Add the VSC endpoints.**
 
-Endpoints are:
-```
-s.objectstorage.io
-s-us.objectstorage.io
-s-us-west-2.objectstorage.io
-s-us-central-1.objectstorage.io
-s-eu.objectstorage.io
-s-eu-west-1.objectstorage.io
-s-eu-east-2.objectstorage.io
-```
+List of current endpoints are located [[Here|VSC Overview#endpoints]]
 
 *\[NOTE\] using your favorite text editor look for the variable `my
 @endpoints` so that the top of the file looks something like this:*

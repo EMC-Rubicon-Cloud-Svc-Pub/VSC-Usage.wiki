@@ -2,7 +2,7 @@ Everything about Virtustream Storage Cloud.
 
 * [VSC Overview](VSC overview)
 
-Usage
+Object Storage Usage
 
 * [Use S3curl with VSC](Use S3curl with VSC)
 * [Use boto with VSC](Use boto with VSC)

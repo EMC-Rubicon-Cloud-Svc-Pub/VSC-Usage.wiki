@@ -246,18 +246,18 @@ bucket names are:
 
 The following examples are valid bucket names:
 
--   myemcbucket
+-   myvscbucket
 
--   my.emc.bucket
+-   my.vsc.bucket
 
--   myemcbucket.1
+-   myvscbucket.1
 
 The following examples are invalid bucket names:
 
 | **Invalid Bucket Name**   | **Comment** |
 | ------------------------- | ---------------------------------------------- |
-| .myemcbucket              | Bucket name cannot start with a period (.). |
-| myemcbucket.              | Bucket name cannot end with a period (.). |
+| .myvscbucket              | Bucket name cannot start with a period (.). |
+| myvscbucket.              | Bucket name cannot end with a period (.). |
 | my..examplebucket         | There can be only one period between labels. |
 
 Common Use Cases For VSC

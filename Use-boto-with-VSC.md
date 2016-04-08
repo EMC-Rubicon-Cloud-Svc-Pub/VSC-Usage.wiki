@@ -8,7 +8,7 @@ http://boto.readthedocs.org/en/latest/s3_tut.html*
 to VSC 'US' geo endpoint.**
 
 *\[NOTE\] Replace OBJECT_USER and OBJECT_USER_SECRET_KEY with your
-object users credentials*
+object user's credentials*
 
 ```python
 ACCESS_SERVER='s-us.objectstorage.io'

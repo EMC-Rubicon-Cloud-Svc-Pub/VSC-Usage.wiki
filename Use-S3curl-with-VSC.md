@@ -57,11 +57,11 @@ vi .s3curl
 **Paste you credentials into the file in the following format:**
 
 ```perl
-%awsSecretAccessKeys = (\
-    s3curl_demo =>; {\
-        id =>; OBJECT_USER,\
-        key =>; OBJECT_USER_SECRET_KEY,\
-    },\
+%awsSecretAccessKeys = (
+    s3curl_demo =>; {
+        id =>; OBJECT_USER,
+        key =>; OBJECT_USER_SECRET_KEY,
+    },
 );
 ```
 

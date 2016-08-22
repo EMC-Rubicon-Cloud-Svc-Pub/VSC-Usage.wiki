@@ -24,25 +24,24 @@ List of current endpoints are located [[Here|VSC Overview#endpoints]]
 @endpoints` so that the top of the file looks something like this:*
 
 ```perl
-*\# begin customizing here\
-my @endpoints = ( 's3.amazonaws.com',\
- 's3-us-west-1.amazonaws.com',\
- 's3-us-west-2.amazonaws.com',\
- 's3-us-gov-west-1.amazonaws.com',\
- 's3-eu-west-1.amazonaws.com',\
- 's3-ap-southeast-1.amazonaws.com',\
- 's3-ap-northeast-1.amazonaws.com',\
- 's3-sa-east-1.amazonaws.com',\
- \#New VSC Endpoints\
- 's.objectstorage.io',\
- 's-us.objectstorage.io',\
- 's-us-west-2.objectstorage.io',\
- 's-us-central-1.objectstorage.io',\
- 's-eu.objectstorage.io',\
- 's-eu-west-1.objectstorage.io',\
- 's-eu-east-2.objectstorage.io',\
-\
-);\
+*# begin customizing here
+my @endpoints = ( 's3.amazonaws.com',
+ 's3-us-west-1.amazonaws.com',
+ 's3-us-west-2.amazonaws.com',
+ 's3-us-gov-west-1.amazonaws.com',
+ 's3-eu-west-1.amazonaws.com',
+ 's3-ap-southeast-1.amazonaws.com',
+ 's3-ap-northeast-1.amazonaws.com',
+ 's3-sa-east-1.amazonaws.com',
+ #New VSC Endpoints
+ 's.objectstorage.io',
+ 's-us.objectstorage.io',
+ 's-us-west-2.objectstorage.io',
+ 's-us-central-1.objectstorage.io',
+ 's-eu.objectstorage.io',
+ 's-eu-west-1.objectstorage.io',
+ 's-eu-east-2.objectstorage.io',
+);
 ```
 
 **You can now use s3curl.pl, to make things easier you can also create
